@@ -6,7 +6,23 @@
   <title>GARENTA — Araç Kiralama Sözleşme Poliçesi</title>
   <style>
     body{background:#f3f3f3;margin:0;padding:30px 0;font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center}
-    .page{width:800px;background:#fff;padding:36px 48px;box-shadow:0 8px 28px rgba(0,0,0,.08);position:relative;color:#222}
+    .page {
+    max-width: 800px;
+    width: 100%;
+    background:#fff;
+    padding:20px;
+    box-shadow:0 8px 28px rgba(0,0,0,.08);
+    position:relative;
+    color:#222;
+    box-sizing:border-box;
+}
+
+@media (min-width: 800px) {
+    .page {
+        padding:36px 48px;
+    }
+}
+
     
     .brand{color:#d1001a;font-weight:900;font-size:60px;text-align:center;letter-spacing:3px}
     .subtitle{text-align:center;font-weight:700;color:#2b2b2b;margin-top:4px;font-size:15px}
